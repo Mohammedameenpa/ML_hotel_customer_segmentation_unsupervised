@@ -1,0 +1,6 @@
+Cluster,lead_time,stays_in_weekend_nights,stays_in_week_nights,adults,children,babies,is_repeated_guest,previous_cancellations,previous_bookings_not_canceled,booking_changes,days_in_waiting_list,adr,required_car_parking_spaces,total_of_special_requests,total_stay,total_guests,estimated_revenue
+0,78.77,1.01,2.63,1.88,0.14,0.01,0.04,0.03,0.19,0.27,0.02,106.59,0.09,0.71,3.64,2.03,396.04
+1,208.42,0.66,3.01,1.67,0.01,0.0,0.01,0.0,0.03,0.67,109.7,79.99,0.08,0.17,3.66,1.68,275.96
+2,438.92,0.0,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.33,367.67,69.17,0.0,0.17,2.0,2.0,138.33
+3,293.71,0.56,2.91,1.9,0.03,0.0,0.0,0.0,0.0,0.35,199.52,86.72,0.0,0.14,3.47,1.93,302.91
+4,159.49,0.56,2.4,1.63,0.01,0.0,0.01,0.22,0.13,0.55,51.53,85.23,0.0,0.16,2.96,1.64,241.05
